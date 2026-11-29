@@ -6,11 +6,15 @@
 
 WhistleRef is an IRC client designed specifically for osu! tournament referees who want all their tools in one place.
 
-It connects to osu!bancho IRC and gives you the things you actually need during a match: custom shortcuts, lobby controls, score tracking, automatic result messages, timers, and more. It works whether you create the lobby yourself or join one that is already running.
+It connects to osu!bancho IRC and gives you the things you actually need during a match: custom shortcuts, lobby controls, score tracking, automatic result messages, timers, and more.
+
+> [!CAUTION]
+> Do not use this software. In its current state it's simply not worth your attention. Complete rewrite is in development, but it is not public yet.
+> For any inquiries contact `@tracexr` on Discord.
 
 > [!WARNING]
 > This project is in **early state** and **active development**. Expect bugs, missing functionality and frequent updates. Please open an issue on [GitHub](https://github.com/FeeFort/WhistleRef/issues) if you've noticed a bug or have any suggestions.
-> Alternatively, you can contact `@dr1ma` or `@tracexr` on [Discord](https://discord.com/) if you have any questions regarding this project.
+> Alternatively, you can contact `@tracexr` on [Discord](https://discord.com/) if you have any questions regarding this project.
 
 ## Features
 
